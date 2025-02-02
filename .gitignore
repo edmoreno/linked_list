@@ -1,0 +1,45 @@
+# Ruby specific ignores
+*.gem
+*.rbc
+/.config
+/coverage/
+/InstalledFiles
+/pkg/
+/spec/reports/
+/spec/examples.txt
+/test/tmp/
+/test/version_tmp/
+/tmp/
+
+# Environment normalization
+/.bundle/
+/vendor/bundle
+/lib/bundler/man/
+
+# Logging and temporary files
+*.log
+.byebug_history
+
+# Environment variables and secrets
+.env
+.env.*
+
+# RVM and rbenv files
+.rvmrc
+.ruby-version
+.ruby-gemset
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
